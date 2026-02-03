@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #141e30, #243b55);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    color: white;
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+#addBtn {
+    width: 45px;
+    border-radius: 12px;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00f5a0, #00d9f5);
+    color: black;
+    transition: 0.3s ease;
+}
+
+#addBtn:hover {
+    transform: scale(1.1);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+li span {
+    cursor: pointer;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete {
+    background: #ff4b5c;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.delete:hover {
+    background: #ff1e38;
+}
+
+#emptyMessage {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: 10px;
+}
